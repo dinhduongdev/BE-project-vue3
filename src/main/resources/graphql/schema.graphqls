@@ -1,0 +1,13 @@
+type User {
+    id: ID!
+    username: String!
+}
+
+type Query {
+    hello: String!
+}
+
+type Mutation {
+    register(username: String!, password: String!): User!
+    login(username: String!, password: String!): User!
+}
